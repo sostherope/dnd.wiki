@@ -1,3 +1,6 @@
+**smiling bandit**
+---
+
 Starting Hit Points (HP) : 7
 
 Starting Hit Die (HD) : 1d8
