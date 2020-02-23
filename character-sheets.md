@@ -15,6 +15,7 @@ CHA: 14
 Usable Weapons & Armour : All blunt
 weapons, cloth, leather, mail, all helmets,
 all shields
+
 Attack Damage : 1d6 or 1d4 if unarmed
 
 Holy Symbol: Thrice-knotted cord
