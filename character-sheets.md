@@ -29,10 +29,11 @@ Holy Symbol: Thrice-knotted cord
  - shield (+1 Armour Die)
  - purse
  - forbidden holy scriptures
- 
+ - cigars
+
 # Coin
 
-13
+12
  
 # Spells
 
