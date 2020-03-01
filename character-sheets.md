@@ -1,16 +1,16 @@
 **smiling bandit**
 ---
 
-Starting Hit Points (HP) : 7
+Maximum Hit Points (HP) : 11
 
 Starting Hit Die (HD) : 1d8
 
-STR: 12
-DEX: 9
+STR: 14
+DEX: 10
 CON: 11
 INT: 10
 WIS: 7
-CHA: 14
+CHA: 15
 
 Usable Weapons & Armour : All blunt
 weapons, cloth, leather, mail, all helmets,
