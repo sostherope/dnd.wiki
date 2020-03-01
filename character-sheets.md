@@ -34,7 +34,7 @@ Holy Symbol: Thrice-knotted cord
 
 # Coin
 
-7
+21
  
 # Spells
 
