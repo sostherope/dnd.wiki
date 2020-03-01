@@ -32,6 +32,7 @@ Holy Symbol: Thrice-knotted cord
  - cigars
  - five coins (porter)
  - torches
+ - snakeskin chunk
 
 # Coin
 
