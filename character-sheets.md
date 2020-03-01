@@ -31,6 +31,7 @@ Holy Symbol: Thrice-knotted cord
  - forbidden holy scriptures
  - cigars
  - five coins (porter)
+ - torches
 
 # Coin
 
