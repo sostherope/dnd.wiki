@@ -1,9 +1,10 @@
 **smiling bandit**
+Level 2 Cleric
 ---
 
 Maximum Hit Points (HP) : 11
 
-Starting Hit Die (HD) : 1d8
+Hit Dice (HD) : 2d8
 
 STR: 14
 DEX: 10
