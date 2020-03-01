@@ -30,10 +30,11 @@ Holy Symbol: Thrice-knotted cord
  - purse
  - forbidden holy scriptures
  - cigars
+ - five coins (porter)
 
 # Coin
 
-12
+7
  
 # Spells
 
