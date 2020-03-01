@@ -33,6 +33,7 @@ Holy Symbol: Thrice-knotted cord
  - five coins (porter)
  - torches
  - snakeskin chunk
+ - small tin shield
 
 # Coin
 
