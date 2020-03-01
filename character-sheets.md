@@ -34,6 +34,7 @@ Holy Symbol: Thrice-knotted cord
  - torches
  - snakeskin chunk
  - small tin shield
+ - seeds
 
 # Coin
 
